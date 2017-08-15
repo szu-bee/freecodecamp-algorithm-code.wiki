@@ -7,5 +7,7 @@
 提示：你可以有多种实现方式，最简洁的方式莫过于Array.prototype.every()。
 
 ```js
-
+function every(collection, pre) {
+  return collection.every(obj => obj.hasOwnProperty(pre) && obj[pre]);
+}
 ```

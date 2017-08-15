@@ -11,5 +11,22 @@ sumTwoAnd(3) 返回 5。
 如果两个参数都不是有效的数字，则返回 undefined。
 
 ```js
-
+function add() {
+  function isNum(x) {
+    return typeof x === 'number';
+  }
+  
+  let arr = [...arguments];
+  
+  if (arr.some(e => !isNum(e))) return;
+  if (arr.length === 2) {
+    return arr[0] + arr[1];
+  }
+  
+  return function(next) {
+    if (isNum(next)) {
+      return arr[0] + next;
+    }
+  };
+}
 ```
