@@ -30,9 +30,11 @@
 
 最后返回数组的剩余部分，如果没有剩余，就返回一个空数组。
 
+> 注意数组为空时不能继续shift()
+
 ```js
 function drop(arr, func) {
-  while (!func(arr[0])) {
+  while (arr.length && !func(arr[0])) {
     arr.shift();
   }
   
