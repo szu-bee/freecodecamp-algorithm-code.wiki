@@ -6,7 +6,7 @@ Main list:
 
 - [Reverse a String](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Reverse-a-String)
 - [Factorialize a Number](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Factorialize-a-Number)
-- [Check for Palindromes]()
+- [Check for Palindromes](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Check-for-Palindromes)
 - [Find the Longest Word in a String]()
 - [Title Case a Sentence]()
 - [Return Largest Numbers in Arrays]()
