@@ -3,5 +3,15 @@
 参考资料：https://dev.w3.org/html5/html-author/charref
 
 ```js
+function convert(str) {
+  const entityMap = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&apos;'
+  };
 
+  return [].map.call(str, char => entityMap[char] || char).join('');
+}
 ```

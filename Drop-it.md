@@ -31,5 +31,11 @@
 最后返回数组的剩余部分，如果没有剩余，就返回一个空数组。
 
 ```js
-
+function drop(arr, func) {
+  while (!func(arr[0])) {
+    arr.shift();
+  }
+  
+  return arr.slice(0);
+}
 ```
