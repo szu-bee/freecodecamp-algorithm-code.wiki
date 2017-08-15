@@ -16,7 +16,7 @@ function smallestCommons(arr) {
   
   // 求两数的最小公倍数
   function scm(a, b) {
-    const bigger = a > b ? a : b;
+    const bigger = Math.max(a, b);
     for (let i = bigger; i <= a * b; i++) {
       if (i % a === 0 && i % b === 0) {
         return i;
