@@ -1,8 +1,10 @@
 Welcome to the freecodecamp-algorithm-code wiki!
 
+All test examples could be found in https://freecodecamp.cn/home
+
 Main list:
 
-### 初级算法题
+### 初级算法题(Basic Algorithm Scripting)
 
 - [Reverse a String](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Reverse-a-String)
 - [Factorialize a Number](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Factorialize-a-Number)
@@ -21,21 +23,21 @@ Main list:
 - [Seek and Destroy](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Seek-and-Destroy)
 - [Caesars Cipher](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Caesars-Cipher)
 
-### 中级算法题
+### 中级算法题(Intermediate Algorithm Scripting)
 
-- [Sum All Numbers in a Range]()
-- [Diff Two Arrays]()
-- [Roman Numeral Converter]()
-- [Where art thou]()
-- [Search and Replace]()
-- [Pig Latin]()
-- [DNA Pairing]()
-- [Missing letters]()
-- [Boo who]()
-- [Sorted Union]()
+- [Sum All Numbers in a Range](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Sum-All-Numbers-in-a-Range)
+- [Diff Two Arrays](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Diff-Two-Arrays)
+- [Roman Numeral Converter](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Roman-Numeral-Converter)
+- [Where art thou](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Where-art-thou)
+- [Search and Replace](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Search-and-Replace)
+- [Pig Latin](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Pig-Latin)
+- [DNA Pairing](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/DNA-Pairing)
+- [Missing letters](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Missing-letters)
+- [Boo who](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Boo-who)
+- [Sorted Union](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Sorted-Union)
 - [Convert HTML Entities]()
 - [Spinal Tap Case]()
-- [Sum All Odd Fibonacci Numbers]()
+- [Sum All Odd Fibonacci Numbers](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Sum-All-Odd-Fibonacci-Numbers)
 - [Sum All Primes]()
 - [Smallest Common Multiple]()
 - [Finders Keepers]()
