@@ -1,3 +1,5 @@
+### 初级算法题
+
 1. [Reverse a String](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Reverse-a-String)
 2. [Factorialize a Number](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Factorialize-a-Number)
 3. [Check for Palindromes]()
