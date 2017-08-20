@@ -1,6 +1,6 @@
 Welcome to the freecodecamp-algorithm-code wiki!
 
-**All test examples could be found in https://freecodecamp.cn/home**
+**All test examples could be found in https://freecodecamp.cn/home** or https://freecodecamp.cn/szu-bee
 
 Main list:
 
