@@ -3,4 +3,4 @@
 * 算法题目录
     * [[初级|Basic Algorithm Scripting]]
     * [[中级|Intermediate Algorithm Scripting]]
-    * [[高级|home]]
+    * [[高级|Advanced Algorithm Scripting]]
