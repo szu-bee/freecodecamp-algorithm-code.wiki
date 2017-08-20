@@ -48,5 +48,5 @@ Main list:
 - [Arguments Optional](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Arguments-Optional)
 
 ### 高级算法题(Advanced Algorithm Scripting)
-- [Symmetric Difference]()
+- [Symmetric Difference](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Symmetric-Difference)
 
