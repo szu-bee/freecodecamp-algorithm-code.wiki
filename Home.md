@@ -47,4 +47,6 @@ Main list:
 - [Everything Be True](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Everything-Be-True)
 - [Arguments Optional](https://github.com/szu-bee/freecodecamp-algorithm-code/wiki/Arguments-Optional)
 
+### 高级算法题(Advanced Algorithm Scripting)
+- [Symmetric Difference]()
 
